@@ -12,6 +12,7 @@ import { useEffect } from 'react';
 import { Text, TouchableOpacity, View } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import 'react-native-reanimated';
+import "./global.css";
 
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
@@ -127,6 +128,12 @@ function RootLayoutNav() {
             headerBackTitle: "",
             headerShadowVisible: false,
             headerStyle: { backgroundColor: Colors.background },
+          }}
+        />
+        <Stack.Screen
+          name="(authenticated)/(tabs)"
+          options={{
+            headerShown: false,
           }}
         />
       </Stack>

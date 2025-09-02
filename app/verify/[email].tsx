@@ -34,7 +34,7 @@ const Page: FC = () => {
     const verifyCode = async () => {
         try {
             setLoading(true);
-            // Assuming signUp.verifyCode is the method to verify the code
+            // Assuming signUp.verifyCode is the method to verify the code465172
             await signUp!.attemptEmailAddressVerification({ code });
 
             await setActive!({ session: signUp!.createdSessionId });
